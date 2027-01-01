@@ -1,0 +1,16 @@
+# 광주 첨단3지구 제일풍경채 A6BL 분양 안내
+
+> 첨단3지구 제일풍경채 A6BL의 분양 조건, 평면 타입, 단지 및 입지 정보와 방문 예약을 안내하는 한국어 웹사이트입니다.
+
+## 주요 안내
+
+- [분양 안내](https://aptkwangju.vercel.app/): 단지 개요, 분양가 및 계약 조건, 입지와 커뮤니티, 방문 예약 안내.
+- [계약 조건](https://aptkwangju.vercel.app/#terms): 계약금과 납부 일정.
+- [타입별 평면 및 분양가](https://aptkwangju.vercel.app/#types): 타입별 상세 정보.
+- [단지 안내](https://aptkwangju.vercel.app/#site): 단지 배치 및 커뮤니티.
+- [입지 안내](https://aptkwangju.vercel.app/#location): 첨단3지구 입지 및 개발 계획.
+- [방문 예약](https://aptkwangju.vercel.app/#apply): 분양 상담 및 방문 예약.
+
+## 참고
+
+분양 안내 페이지에 따르면 A6BL은 638세대, 11개 동이며 2029년 8월 입주 예정입니다. 분양가, 계약 조건, 입주 및 개발 일정은 변경될 수 있으므로 최신 안내와 모집공고를 확인하세요.
